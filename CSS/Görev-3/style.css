@@ -1,0 +1,203 @@
+/* Genel Sıfırlamalar ve Sayfa Düzeni */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Roboto, arial, sans-serif;
+    font-size: 14px;
+    color: #202124;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Sayfayı ekran yüksekliğine zorlar, böylece footer hep en altta kalır */
+    background-color: #ffffff;
+}
+
+/* Link Ortak Ayarları */
+a {
+    text-decoration: none;
+    color: #70757a;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #202124;
+}
+
+/* --- ÜST NAVİGASYON BARI --- */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 20px;
+    height: 60px;
+}
+
+.nav-left, .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-right a {
+    color: #000000;
+}
+
+/* Dokuz Nokta Uygulamalar İkonu */
+.apps-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.apps-icon:hover {
+    background-color: rgba(60,64,67,0.08);
+}
+
+.apps-icon svg {
+    width: 24px;
+    height: 24px;
+    fill: #5f6368;
+}
+
+/* Oturum Açın Butonu */
+.sign-in-btn {
+    background-color: #1a73e8;
+    color: #ffffff;
+    border: 1px solid transparent;
+    padding: 9px 23px;
+    font-weight: 500;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.sign-in-btn:hover {
+    background-color: #1b66c9;
+    box-shadow: 0 1px 2px 0 rgba(60,64,67,0.3), 0 1px 3px 1px rgba(60,64,67,0.15);
+}
+
+/* --- MERKEZ İÇERİK ALANI --- */
+.main-content {
+    flex: 1; /* Kalan tüm boşluğu kaplamasını sağlar */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px; /* Logoyu yukarıdan biraz aşağı itmek için */
+}
+
+/* Logo Alanı */
+.logo-container {
+    margin-bottom: 26px;
+}
+
+.logo-container img {
+    width: 272px;
+    height: 92px;
+}
+
+/* Arama Çubuğu Kutusu (Kapsayıcı) */
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 584px;
+    height: 44px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    padding: 0 14px;
+    margin-bottom: 28px;
+    transition: box-shadow 0.1s;
+}
+
+/* Üzerine gelince veya içine odaklanınca gölge efekti */
+.search-box:hover, .search-box:focus-within {
+    background-color: #fff;
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    border-color: rgba(223,225,229,0);
+}
+
+.search-input {
+    flex: 1;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding: 0 10px;
+    background-color: transparent;
+}
+
+/* Arama ve Mikrofon İkonları */
+.search-icon svg, .mic-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.search-icon svg {
+    fill: #9aa0a6;
+}
+
+.mic-icon {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+/* --- ARAMA BUTONLARI --- */
+.buttons-container {
+    display: flex;
+    gap: 12px;
+}
+
+.google-btn {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    color: #3c4043;
+    padding: 0 16px;
+    height: 36px;
+    min-width: 54px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.google-btn:hover {
+    border: 1px solid #dadce0;
+    color: #202124;
+    background-color: #f8f9fa;
+}
+
+/* --- FOOTER ALANI --- */
+.footer {
+    background-color: #f2f2f2;
+    border-top: 1px solid #e4e4e4;
+    width: 100%;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    height: 47px;
+    align-items: center;
+    flex-wrap: wrap; /* Küçük ekranlarda esnemesi için */
+}
+
+.footer-left, .footer-right {
+    display: flex;
+    gap: 27px;
+}
+
+.footer-links a {
+    font-size: 14px;
+    color: #70757a;
+}

@@ -1,0 +1,82 @@
+/* Google Fonts'tan Roboto fontunu içeri aktarıyoruz */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* Tüm sayfanın genel yapısı */
+body {
+    background-color: #FDFBF7; /* Göz yormayan açık krem/sarımsı arka plan */
+    font-family: 'Roboto', sans-serif;
+    text-align: center; /* Tüm içeriği yatayda ortalar */
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Başlık Renklendirmeleri */
+h1 {
+    color: #C8102E; /* Koyu Kırmızı */
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #8A2BE2; /* Mor */
+    margin-top: 20px;
+}
+
+h3 {
+    color: #B8860B; /* Hardal/Altın sarısı rengi - Vizyon/Misyon için */
+}
+
+/* Navigasyon (Menü) Linkleri */
+nav {
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #551A8B; /* Link moru */
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #C8102E;
+}
+
+/* Paragraflar */
+p {
+    max-width: 800px;
+    margin: 15px auto; /* Sağdan soldan ortalamak için auto */
+    line-height: 1.5;
+}
+
+/* Ana Sayfa Liste Ayarları */
+.instrument-list {
+    list-style-position: inside; /* İpucunda belirtildiği gibi noktaları içeri/ortaya alır */
+    padding: 0;
+    margin-top: 15px;
+}
+
+/* Ürünlerimiz Sayfası Liste Ayarları */
+.products-list {
+    list-style-position: inside;
+    list-style-type: decimal;
+    padding: 0;
+}
+
+.product-item {
+    margin-bottom: 40px;
+}
+
+.product-item img {
+    display: block;
+    margin: 10px auto;
+    max-width: 250px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 18px;
+}

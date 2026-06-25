@@ -1,0 +1,129 @@
+<p>
+    Proje 1
+
+[22,27,16,2,18,6] -> Insertion Sort
+
+Yukarı verilen dizinin sort türüne göre aşamalarını yazınız.
+
+Big-O gösterimini yazınız.
+
+Time Complexity: Dizi sıralandıktan sonra 18 sayısı aşağıdaki case'lerden hangisinin kapsamına girer? Yazınız
+
+Average case: Aradığımız sayının ortada olması
+Worst case: Aradığımız sayının sonda olması
+Best case: Aradığımız sayının dizinin en başında olması.
+.
+
+[7,3,5,8,2,9,4,15,6] dizisinin Selection Sort'a göre ilk 4 adımını yazınız.
+</p>
+
+<p>
+    1) Insertion Sort Aşamaları
+
+Verilen dizi:
+
+[22, 27, 16, 2, 18, 6]
+
+Insertion Sort'ta her adımda soldaki kısım sıralı kabul edilir ve sıradaki eleman uygun yerine yerleştirilir.
+
+Adım 1
+
+27, 22'den büyük olduğu için yer değiştirme olmaz.
+
+[22, 27, 16, 2, 18, 6]
+Adım 2
+
+16, 27 ve 22'den küçük olduğu için başa alınır.
+
+[16, 22, 27, 2, 18, 6]
+Adım 3
+
+2 en küçük eleman olduğu için başa alınır.
+
+[2, 16, 22, 27, 18, 6]
+Adım 4
+
+18, 16 ile 22 arasına yerleşir.
+
+[2, 16, 18, 22, 27, 6]
+Adım 5
+
+6, 2 ile 16 arasına yerleşir.
+
+[2, 6, 16, 18, 22, 27]
+2) Big-O Gösterimi
+
+Insertion Sort için:
+
+Best Case: O(n)
+Average Case: O(n²)
+Worst Case: O(n²)
+
+Bu soru için beklenen cevap:
+
+O(n²)
+3) Time Complexity Sorusu
+
+Dizi sıralandıktan sonra:
+
+[2, 6, 16, 18, 22, 27]
+
+18 sayısı dizinin tam ortasına yakın bir konumdadır.
+
+Bu nedenle:
+
+Average Case
+
+kapsamına girer.
+
+Cevap: Average Case (Aradığımız sayının ortada olması)
+
+4) Selection Sort İlk 4 Adım
+
+Başlangıç dizisi:
+
+[7,3,5,8,2,9,4,15,6]
+1. Adım
+
+En küçük eleman = 2
+
+7 ile yer değiştirir.
+
+[2,3,5,8,7,9,4,15,6]
+2. Adım
+
+Kalan bölümde en küçük eleman = 3
+
+Zaten doğru yerde.
+
+[2,3,5,8,7,9,4,15,6]
+3. Adım
+
+Kalan bölümde en küçük eleman = 4
+
+5 ile yer değiştirir.
+
+[2,3,4,8,7,9,5,15,6]
+4. Adım
+
+Kalan bölümde en küçük eleman = 5
+
+8 ile yer değiştirir.
+
+[2,3,4,5,7,9,8,15,6]
+İlk 4 adımın sonucu
+Başlangıç:
+[7,3,5,8,2,9,4,15,6]
+
+1. Adım:
+[2,3,5,8,7,9,4,15,6]
+
+2. Adım:
+[2,3,5,8,7,9,4,15,6]
+
+3. Adım:
+[2,3,4,8,7,9,5,15,6]
+
+4. Adım:
+[2,3,4,5,7,9,8,15,6]
+</p>

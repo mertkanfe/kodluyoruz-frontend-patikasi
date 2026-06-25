@@ -1,0 +1,146 @@
+/* Genel Sayfa Ayarları (1998 esintili font ve sıfırlamalar) */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 20px 0;
+    text-align: center; /* İçeriklerin genel olarak ortalanması */
+}
+
+/* Logo Alanı */
+.logo-area {
+    margin-bottom: 10px;
+}
+
+.logo-area img {
+    max-width: 350px;
+    height: auto;
+}
+
+/* Arama Alanı (Gri Arka Planlı Şerit) */
+.search-container {
+    background-color: #eeeeee;
+    padding: 10px 0 15px 0;
+    border-top: 1px solid #cccccc;
+    width: 100%;
+}
+
+.search-title {
+    font-size: 14px;
+    margin: 0 0 8px 0;
+    color: #000000;
+}
+
+.search-input {
+    width: 400px;
+    padding: 2px;
+    font-size: 14px;
+    margin-bottom: 8px;
+    border: 1px solid #7f7f7f;
+}
+
+.search-btn {
+    font-size: 13px;
+    padding: 1px 6px;
+    margin: 0 3px;
+    background-color: #f0f0f0;
+    border: 1px solid #7f7f7f;
+    cursor: pointer;
+}
+
+/* Bilgi Paneli (Üç Renkli Yan Yana Kutu) */
+.info-board {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 0;
+}
+
+/* Sütunların Ortak Özellikleri (DRY Prensibi) */
+.column {
+    padding: 15px 10px;
+    font-size: 13px;
+    height: 90px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Linklerin Ortak Tasarımı */
+.column a {
+    color: #0000cc;
+    text-decoration: underline;
+    margin: 2px 0;
+}
+
+.column a:hover {
+    color: #ff0000;
+}
+
+/* Sütunların Kendine Has Renkleri ve Genişlikleri */
+.col-left {
+    background-color: #7ee5da; /* Turkuaz tonu */
+    width: 35%;
+}
+
+.col-left h3 {
+    margin: 0 0 4px 0;
+    font-size: 14px;
+    font-weight: normal;
+    color: #000000;
+}
+
+.col-center {
+    background-color: #5ec4cd; /* Orta mavi/turkuaz tonu */
+    width: 20%;
+    border-left: 1px solid #ffffff;
+    border-right: 1px solid #ffffff;
+}
+
+.col-right {
+    background-color: #61aba4; /* Koyu yeşil/mavi tonu */
+    width: 41%;
+}
+
+/* Bülten Abonelik Alanı Detayları */
+.subscribe-text {
+    margin: 0 0 5px 0;
+    font-size: 12px;
+    line-height: 1.2;
+    color: #000000;
+}
+
+.email-input {
+    width: 160px;
+    padding: 1px;
+    font-size: 12px;
+    border: 1px solid #7f7f7f;
+    margin-bottom: 5px;
+}
+
+.subscribe-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.subscribe-btn {
+    font-size: 11px;
+    padding: 1px 4px;
+    background-color: #f0f0f0;
+    border: 1px solid #7f7f7f;
+    cursor: pointer;
+}
+
+.col-right .archive-link {
+    font-size: 12px;
+}
+
+/* Footer Alt Kısım */
+.footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #333333;
+}
